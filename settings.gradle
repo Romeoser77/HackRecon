@@ -1,0 +1,2 @@
+rootProject.name = "HackRecon"
+include ":app"
